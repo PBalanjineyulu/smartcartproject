@@ -2827,22 +2827,5 @@ def edit_address(address_id):
     return redirect('/user/shipping-address')
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 if __name__=="__main__":
     app.run(debug=True)
