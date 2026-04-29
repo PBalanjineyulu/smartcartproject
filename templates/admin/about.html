@@ -1,0 +1,171 @@
+{% extends "admin/base_admin.html" %}
+
+{% block title %}About | SmartCart{% endblock %}
+
+{% block css %}
+<style>
+    .hero {
+        padding: 60px 15px;
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-weight: 800;
+        font-size: 2.2rem;
+    }
+
+    .hero p {
+        color: #64748b;
+        max-width: 600px;
+        margin: auto;
+        font-size: 0.95rem;
+    }
+
+    .feature-card {
+        border-radius: 16px;
+        border: none;
+        transition: all 0.3s ease;
+        background: #fff;
+    }
+
+    .feature-card:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 20px 40px rgba(0,0,0,0.12);
+    }
+
+    .icon-box {
+        width: 60px;
+        height: 60px;
+        border-radius: 12px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin: auto;
+    }
+
+    .bg-soft-primary { background: rgba(37,99,235,0.1); }
+    .bg-soft-success { background: rgba(16,185,129,0.1); }
+    .bg-soft-warning { background: rgba(245,158,11,0.1); }
+
+    .section-title {
+        font-weight: 700;
+    }
+
+    .tech-box {
+        border-radius: 14px;
+        background: #f8fafc;
+        padding: 12px 18px;
+        display: inline-block;
+        margin: 5px;
+        font-size: 0.85rem;
+    }
+</style>
+{% endblock %}
+
+{% block content %}
+
+<!-- HERO -->
+<div class="hero">
+    <h1>About SmartCart</h1>
+    <p>
+        SmartCart is a modern admin dashboard designed to manage products,
+        categories, and inventory efficiently with a clean and scalable interface.
+    </p>
+</div>
+
+<!-- FEATURES -->
+<div class="container pb-4">
+    <div class="row g-3 g-md-4">
+
+        <!-- Card 1 -->
+        <div class="col-12 col-sm-6 col-lg-4">
+            <div class="card feature-card p-4 text-center h-100">
+                <div class="icon-box bg-soft-primary mb-3">
+                    <i class="bi bi-speedometer2 fs-4 text-primary"></i>
+                </div>
+                <h6 class="fw-bold">Fast & Efficient</h6>
+                <p class="text-muted small">
+                    Optimized dashboard for quick product and order management.
+                </p>
+            </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="col-12 col-sm-6 col-lg-4">
+            <div class="card feature-card p-4 text-center h-100">
+                <div class="icon-box bg-soft-success mb-3">
+                    <i class="bi bi-shield-lock fs-4 text-success"></i>
+                </div>
+                <h6 class="fw-bold">Secure System</h6>
+                <p class="text-muted small">
+                    Protected admin access with authentication & secure sessions.
+                </p>
+            </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="col-12 col-sm-6 col-lg-4">
+            <div class="card feature-card p-4 text-center h-100">
+                <div class="icon-box bg-soft-warning mb-3">
+                    <i class="bi bi-phone fs-4 text-warning"></i>
+                </div>
+                <h6 class="fw-bold">Fully Responsive</h6>
+                <p class="text-muted small">
+                    Works seamlessly across mobile, tablet, and desktop devices.
+                </p>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<!-- STATS (Amazon-style dashboard feel) -->
+<div class="container pb-4">
+    <div class="row g-3 text-center">
+
+        <div class="col-6 col-md-3">
+            <div class="card p-3">
+                <h5 class="fw-bold mb-0">100+</h5>
+                <small class="text-muted">Products</small>
+            </div>
+        </div>
+
+        <div class="col-6 col-md-3">
+            <div class="card p-3">
+                <h5 class="fw-bold mb-0">50+</h5>
+                <small class="text-muted">Categories</small>
+            </div>
+        </div>
+
+        <div class="col-6 col-md-3">
+            <div class="card p-3">
+                <h5 class="fw-bold mb-0">1K+</h5>
+                <small class="text-muted">Orders</small>
+            </div>
+        </div>
+
+        <div class="col-6 col-md-3">
+            <div class="card p-3">
+                <h5 class="fw-bold mb-0">99%</h5>
+                <small class="text-muted">Uptime</small>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<!-- TECHNOLOGY STACK -->
+<div class="container pb-5 text-center">
+    <h5 class="section-title mb-3">Technologies Used</h5>
+
+    <div>
+        <span class="tech-box">Flask (Python)</span>
+        <span class="tech-box">Bootstrap 5</span>
+        <span class="tech-box">SQLite / MySQL</span>
+        <span class="tech-box">HTML5</span>
+        <span class="tech-box">CSS3</span>
+        <span class="tech-box">JavaScript</span>
+    </div>
+</div>
+
+{% endblock %}
